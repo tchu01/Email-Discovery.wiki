@@ -22,3 +22,5 @@ Noteable/Interesting n-grams for training set:
 
 
 ## Visualization:
+
+![Candidate Sentiments](https://github.com/tchu01/Email-Discovery/raw/master/results/sentiment.png)
