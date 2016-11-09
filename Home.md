@@ -2,6 +2,7 @@
 ### Authors: Timothy Chu, Sean Bayley, Cody Hunt
 ### Class: Cal Poly, CSC 582, Natural Language Processing, Prof. Foaad Khosmood
 ### Corpus: New Hampshire Voter Email Corpus 2016
+### Takeout3
 
 ## Preprocessing
 For the preprocessing step, we used the mailbox module provided by Python3 to parse the mbox format. This module gave easy access to the email subjects, dates, and email bodies/payloads. For each candidate, we stored a dictionary where the key was a date, and the value was another dictionary which could be accessed for things like subject, word_tokens, sent_tokens, and payload.
