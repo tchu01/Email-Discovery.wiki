@@ -25,8 +25,8 @@ We wanted to investigate the way candidates express sentiment about their oppone
 Of the 7 candidates remaining, we achieve average scores of 0.82, 0.76, and 0.77 for precision, recall, and f1 respectively. We suspect that this is (in large part) due to the fact that more often than not candidates express extremely positive sentiments about themselves. To investigate this, we performed the same classification task, but rather than sentiment, we simply summed up the number of mentions for each candidate. We achieve similar (though not as good) results. 
 
 We have demonstrated that
-a) We can accurately classify candidates based on sentiment
-b) We can accurately classify candidates based on number of mentions
+a) we can accurately classify candidates based on sentiment
+b) we can accurately classify candidates based on number of mentions
 
 These findings indicate that candidates are consistent in their sentiment expression about themselves and their opponents.
 
